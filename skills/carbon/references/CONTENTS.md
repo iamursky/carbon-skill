@@ -4,7 +4,7 @@ Faithful Markdown conversion of the Carbon Design System practitioner docs, gene
 
 Design and usage guidance for the system as a whole lives at https://www.carbondesignsystem.com.
 
-**323 pages.**
+**324 pages.**
 
 ## @carbon/react — React components
 
@@ -129,6 +129,7 @@ Design and usage guidance for the system as a whole lives at https://www.carbond
 - [Section](react/components/Section.md) — `react/components/Section.md`
 - [Select](react/components/Select.md) — `react/components/Select.md`
 - [ShapeIndicator](react/components/ShapeIndicator.md) — `react/components/ShapeIndicator.md`
+- [SidePanel](react/components/SidePanel-2.md) — `react/components/SidePanel-2.md`
 - [SidePanel](react/components/SidePanel.md) — `react/components/SidePanel.md`
 - [SingleAddSelect pattern](react/components/SingleAddSelect.md) — `react/components/SingleAddSelect.md`
 - [SkeletonIcon](react/components/SkeletonIcon.md) — `react/components/SkeletonIcon.md`
