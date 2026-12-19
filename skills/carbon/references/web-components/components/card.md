@@ -13,6 +13,7 @@
 - [Overview](#overview)
 - [Clickable](#clickable)
 - [Disabled](#disabled)
+- [Title heading](#title-heading)
 - [Productive and Expressive](#productive-and-expressive)
 - [With AI Label](#with-ai-label)
 - [With Flush Body](#with-flush-body)
@@ -39,11 +40,36 @@ elements handle each visual region.
 ## Clickable
 
 A clickable card makes the entire surface interactive. Set `aria-label` or
-`aria-labelledby` to provide an accessible name. When `href` is set the card
-renders as an `<a>` element; otherwise it uses `role="button"` with full
-keyboard support (Enter / Space).
+`aria-labelledby` on `cds-card` to provide an accessible name; it is applied to
+the interactive element inside the card. When `href` is set the card renders as
+an `<a>` element; otherwise it uses `role="button"` with full keyboard support
+(Enter / Space).
 
 ## Disabled
+
+`disabled` mutes the card and exposes its disabled state to assistive
+technology. A disabled card that is not `clickable` is exposed as a group with
+`aria-disabled="true"`; set `aria-label` or `aria-labelledby` on `cds-card` so
+the group has an accessible name. Pass `disabled` separately to interactive
+elements inside the card, because the card does not set their native disabled
+state.
+
+## Title heading
+
+`cds-card-title` renders the title text in a heading element, so assistive
+technology users can navigate cards by heading. The default is `<h2>`, which
+assumes the page has an `<h1>`. Set `title-level` (`h1`–`h6`) to continue the
+heading hierarchy of the page without skipping a level. The label and
+description are not part of the heading, and a title with no text does not
+expose an empty heading.
+
+Inside a clickable card without `href`, which has `role="button"`, assistive
+technology reads the card by its accessible name and does not list the heading.
+A card with `href` is a link, and its heading stays in the heading list.
+
+```html
+<cds-card-title title-level="h3">Usage report</cds-card-title>
+```
 
 ## Productive and Expressive
 
@@ -52,8 +78,9 @@ card title.
 
 ## With AI Label
 
-Place `cds-ai-label` in the `decorator` slot. The card automatically adds the
-`has-ai-label` attribute and applies the AI gradient border treatment.
+Place `cds-ai-label` in the `decorator` slot of `cds-card-header`. The card
+automatically adds the `has-ai-label` attribute and applies the AI gradient
+border treatment.
 
 ## With Flush Body
 
@@ -100,7 +127,8 @@ media to the right.
 ## With Icon
 
 Override the default `ArrowRight` icon in the clickable footer via the
-`footer-icon` slot.
+`footer-icon` slot. A disabled clickable card always shows the `Error` icon
+instead, as in the React card.
 
 ## With Media
 
@@ -139,7 +167,7 @@ This component is also available via CDN.
 
 ```html
 // SPECIFIC VERSION (available starting v2.0.0)
-<script type="module" src="https://1.www.s81c.com/common/carbon/web-components/version/v2.69.0-rc.0/card.min.js"></script>
+<script type="module" src="https://1.www.s81c.com/common/carbon/web-components/version/v2.70.0/card.min.js"></script>
 ```
 
 ## Feedback
