@@ -11,6 +11,12 @@
 - [Isometric illustration](#isometric-illustration)
 - [Pictogram illustration](#pictogram-illustration)
 - [Empty state in a UI](#empty-state-in-a-ui)
+- [Error empty state](#error-empty-state)
+- [No data empty state](#no-data-empty-state)
+- [No tags empty state](#no-tags-empty-state)
+- [Not found empty state](#not-found-empty-state)
+- [Notifications empty state](#notifications-empty-state)
+- [Unauthorized empty state](#unauthorized-empty-state)
 - [Feedback](#feedback)
 
 ## Overview
@@ -49,6 +55,18 @@ style that respects the current text colour.
 Demonstrates three empty-state placements in context: inside a DataTable
 (no search results), inside a tall vertical tile, and inside wide horizontal
 tiles. Toggle `placement` between `left` and `centre`.
+
+## Error empty state
+
+## No data empty state
+
+## No tags empty state
+
+## Not found empty state
+
+## Notifications empty state
+
+## Unauthorized empty state
 
 ## Feedback
 
